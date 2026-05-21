@@ -1,0 +1,231 @@
+ULTIMATE TRADING OS BACKTEST / FORWARD AUDIT REPORT
+========================================================================
+Generated UTC: 2026-05-21T10:13:09
+
+RUN AUDIT
+Mode: BACK
+Symbols: BTCUSD, ETHUSD, XRPUSD, BNBUSD, SOLUSD, USDTUSD, USDCUSD, DOGEUSD, ADAUSD, TRXUSD, LINKUSD, AVAXUSD, SUIUSD, XLMUSD, TONUSD, BCHUSD, HBARUSD, LTCUSD, DOTUSD, UNIUSD, PEPEUSD, AAVEUSD, NEARUSD, ICPUSD, ETCUSD, CROUSD, ATOMUSD, FILUSD, ARBUSD, OPUSD, APTUSD, INJUSD, RENDERUSD, VETUSD, ALGOUSD, KASUSD, MNTUSD, OKBUSD, STXUSD, IMXUSD, TIAUSD, WIFUSD, SEIUSD, FETUSD, GRTUSD, RUNEUSD, LDOUSD, JUPUSD, PYTHUSD, BONKUSD
+Strategies: adaptive_basis_mr, kalman_spread, relative_extremes, crypto_relative_value
+Provider order: binance_futures -> binance -> bybit -> okx -> hyperliquid -> synthetic
+Synthetic allowed: True
+Start date: 2016-05-23T10:13:09.122477
+End date: 2026-05-21T10:13:09.122477
+Row limit: 300000
+Scan profile: fast
+Warmup rows used in fast profile: 1200
+
+RUN CONFIGURATION
+Submit orders: False
+Telegram requested: False
+Data path: not provided
+
+DATA SOURCE STACK AUDIT
+binance_futures: Binance Futures role=ohlcv_funding_oi_orderbook asset=crypto cost=free env=BINANCE_API_KEY,BINANCE_SECRET_KEY
+binance: Binance Spot role=ohlcv_trades_orderbook asset=crypto cost=free
+bybit: Bybit role=ohlcv_funding_oi_orderbook asset=crypto cost=free
+okx: OKX role=ohlcv_funding_oi_orderbook asset=crypto cost=free
+hyperliquid: Hyperliquid role=perp_market_data asset=crypto cost=free
+synthetic: Synthetic Smoke Data role=software_validation_only asset=all cost=free
+Minimum commodity stack: yahoo -> fred -> eia -> usda -> gdelt -> noaa
+Minimum crypto stack: binance_futures -> binance -> bybit -> okx -> hyperliquid
+
+SYMBOL DATA DETAIL
+BTCUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ETHUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+XRPUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+BNBUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+SOLUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+USDTUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+USDCUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+DOGEUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ADAUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+TRXUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+LINKUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+AVAXUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+SUIUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+XLMUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+TONUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+BCHUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+HBARUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+LTCUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+DOTUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+UNIUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+PEPEUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+AAVEUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+NEARUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ICPUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ETCUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+CROUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ATOMUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+FILUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ARBUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+OPUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+APTUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+INJUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+RENDERUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+VETUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+ALGOUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+KASUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+MNTUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+OKBUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+STXUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+IMXUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+TIAUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+WIFUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+SEIUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+FETUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+GRTUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+RUNEUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+LDOUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+JUPUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+PYTHUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+BONKUSD: bars=1200 provider=synthetic first=2026-05-20 14:14:09.122477 last=2026-05-21 10:13:09.122477
+
+REGIME AUDIT
+BTCUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.0002643609580992189, 'reason': 'regime accepted'}
+ETHUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0002528965346592277, 'reason': 'range without expansion'}
+XRPUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00030228891765793597, 'reason': 'regime accepted'}
+BNBUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00034366428009989064, 'reason': 'range without expansion'}
+SOLUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0003013292665665467, 'reason': 'range without expansion'}
+USDTUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.00025950425325858216, 'reason': 'regime accepted'}
+USDCUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00026605588248317157, 'reason': 'regime accepted'}
+DOGEUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00025288524482718083, 'reason': 'range without expansion'}
+ADAUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00028274594978593094, 'reason': 'regime accepted'}
+TRXUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00034022229405533433, 'reason': 'range without expansion'}
+LINKUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0003192148495033234, 'reason': 'range without expansion'}
+AVAXUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.00026430263142438885, 'reason': 'regime accepted'}
+SUIUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00026465657954407717, 'reason': 'regime accepted'}
+XLMUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00025711884625303426, 'reason': 'range without expansion'}
+TONUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.0002661279417726737, 'reason': 'regime accepted'}
+BCHUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0003292599043083467, 'reason': 'range without expansion'}
+HBARUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.000333756596511026, 'reason': 'range without expansion'}
+LTCUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.00027544004500896065, 'reason': 'regime accepted'}
+DOTUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0002615030173352886, 'reason': 'range without expansion'}
+UNIUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00026225714771626593, 'reason': 'range without expansion'}
+PEPEUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.0002555588376295539, 'reason': 'regime accepted'}
+AAVEUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0003125417861431709, 'reason': 'range without expansion'}
+NEARUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.000342227499293087, 'reason': 'regime accepted'}
+ICPUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.0002916514941605008, 'reason': 'regime accepted'}
+ETCUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00025925612156428086, 'reason': 'range without expansion'}
+CROUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00026555874848822636, 'reason': 'range without expansion'}
+ATOMUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00025216558301882673, 'reason': 'regime accepted'}
+FILUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00029300625498019007, 'reason': 'range without expansion'}
+ARBUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.0003430469555235408, 'reason': 'regime accepted'}
+OPUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.00030991869820992137, 'reason': 'regime accepted'}
+APTUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00026097847590071996, 'reason': 'range without expansion'}
+INJUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00026574117064648664, 'reason': 'range without expansion'}
+RENDERUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00025454370797312043, 'reason': 'regime accepted'}
+VETUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0002743696407561823, 'reason': 'range without expansion'}
+ALGOUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00033594248627698384, 'reason': 'regime accepted'}
+KASUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.00032663740562113175, 'reason': 'regime accepted'}
+MNTUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00026875820583641407, 'reason': 'range without expansion'}
+OKBUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.000263257726313125, 'reason': 'range without expansion'}
+STXUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00025960909741151066, 'reason': 'regime accepted'}
+IMXUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.00026029266214933446, 'reason': 'range without expansion'}
+TIAUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.0003219854014408264, 'reason': 'regime accepted'}
+WIFUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.0003386089024863875, 'reason': 'regime accepted'}
+SEIUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0002825631994780295, 'reason': 'range without expansion'}
+FETUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.0002601450465065642, 'reason': 'regime accepted'}
+GRTUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00026415116483114186, 'reason': 'regime accepted'}
+RUNEUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0002531047238175022, 'reason': 'range without expansion'}
+LDOUSD: {'name': 'uptrend_normal_vol', 'tradeable': True, 'trend': 'uptrend', 'volatility': 0.00030352002853691816, 'reason': 'regime accepted'}
+JUPUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0003436123366545535, 'reason': 'range without expansion'}
+PYTHUSD: {'name': 'range_normal_vol', 'tradeable': False, 'trend': 'range', 'volatility': 0.0003001776753043512, 'reason': 'range without expansion'}
+BONKUSD: {'name': 'downtrend_normal_vol', 'tradeable': True, 'trend': 'downtrend', 'volatility': 0.00025940238490701104, 'reason': 'regime accepted'}
+
+SIGNAL INTENT DETAIL
+2026-05-21 10:13:09.122477 adaptive_basis_mr BTCUSD short strength=0.60 reason=basis proxy z=2.40; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread BTCUSD short strength=0.60 reason=dynamic spread dislocation vs ETHUSD z=2.41
+2026-05-21 10:13:09.122477 adaptive_basis_mr XRPUSD long strength=0.84 reason=basis proxy z=-3.36; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread XRPUSD long strength=0.52 reason=dynamic spread dislocation vs BTCUSD z=-2.06
+2026-05-21 10:13:09.122477 adaptive_basis_mr USDTUSD short strength=1.00 reason=basis proxy z=5.06; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr USDCUSD short strength=0.72 reason=basis proxy z=2.88; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr ADAUSD long strength=0.96 reason=basis proxy z=-3.85; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread ADAUSD long strength=0.54 reason=dynamic spread dislocation vs BTCUSD z=-2.17
+2026-05-21 10:13:09.122477 adaptive_basis_mr AVAXUSD short strength=0.86 reason=basis proxy z=3.43; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr SUIUSD short strength=0.85 reason=basis proxy z=3.41; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr TONUSD long strength=1.00 reason=basis proxy z=-4.47; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread TONUSD long strength=0.58 reason=dynamic spread dislocation vs BTCUSD z=-2.30
+2026-05-21 10:13:09.122477 adaptive_basis_mr PEPEUSD long strength=0.99 reason=basis proxy z=-3.97; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread PEPEUSD long strength=0.62 reason=dynamic spread dislocation vs BTCUSD z=-2.46
+2026-05-21 10:13:09.122477 adaptive_basis_mr NEARUSD long strength=0.52 reason=basis proxy z=-2.08; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread ATOMUSD long strength=0.66 reason=dynamic spread dislocation vs BTCUSD z=-2.63
+2026-05-21 10:13:09.122477 adaptive_basis_mr ARBUSD long strength=0.60 reason=basis proxy z=-2.38; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread RENDERUSD long strength=0.63 reason=dynamic spread dislocation vs BTCUSD z=-2.54
+2026-05-21 10:13:09.122477 adaptive_basis_mr ALGOUSD long strength=0.67 reason=basis proxy z=-2.67; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr TIAUSD long strength=0.74 reason=basis proxy z=-2.98; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr FETUSD short strength=1.00 reason=basis proxy z=4.61; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr GRTUSD short strength=0.59 reason=basis proxy z=2.36; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 adaptive_basis_mr LDOUSD long strength=0.83 reason=basis proxy z=-3.34; funding-adjusted mean reversion
+2026-05-21 10:13:09.122477 kalman_spread LDOUSD long strength=0.51 reason=dynamic spread dislocation vs BTCUSD z=-2.06
+2026-05-21 10:13:09.122477 adaptive_basis_mr BONKUSD short strength=1.00 reason=basis proxy z=5.08; funding-adjusted mean reversion
+
+ORDER / FILL DETAIL
+BTCUSD adaptive_basis_mr short qty=63.778238 notional=10000.00 status=filled reason=ok
+BTCUSD kalman_spread short qty=63.775687 notional=9999.60 status=filled reason=ok
+XRPUSD adaptive_basis_mr long qty=37.453098 notional=9999.20 status=filled reason=ok
+XRPUSD kalman_spread long qty=37.451600 notional=9998.80 status=filled reason=ok
+USDTUSD adaptive_basis_mr short qty=41.367641 notional=9998.40 status=filled reason=ok
+USDCUSD adaptive_basis_mr short qty=20.638259 notional=9998.00 status=filled reason=ok
+ADAUSD adaptive_basis_mr long qty=16.710722 notional=9997.60 status=filled reason=ok
+ADAUSD kalman_spread long qty=16.710053 notional=9997.20 status=filled reason=ok
+AVAXUSD adaptive_basis_mr short qty=23.502062 notional=9996.80 status=filled reason=ok
+SUIUSD adaptive_basis_mr short qty=12.345327 notional=9996.40 status=filled reason=ok
+TONUSD adaptive_basis_mr long qty=10.742822 notional=9996.00 status=filled reason=ok
+TONUSD kalman_spread long qty=10.742392 notional=9995.60 status=filled reason=ok
+PEPEUSD adaptive_basis_mr long qty=7.916168 notional=9995.20 status=filled reason=ok
+PEPEUSD kalman_spread long qty=7.915852 notional=9994.80 status=filled reason=ok
+NEARUSD adaptive_basis_mr long qty=7.415621 notional=9994.40 status=filled reason=ok
+ATOMUSD kalman_spread long qty=6.270980 notional=9994.00 status=filled reason=ok
+ARBUSD adaptive_basis_mr long qty=5.953380 notional=9993.60 status=filled reason=ok
+RENDERUSD kalman_spread long qty=5.197476 notional=9993.20 status=filled reason=ok
+ALGOUSD adaptive_basis_mr long qty=4.966188 notional=9992.80 status=filled reason=ok
+TIAUSD adaptive_basis_mr long qty=4.255907 notional=9992.40 status=filled reason=ok
+FETUSD adaptive_basis_mr short qty=7.061909 notional=9992.00 status=filled reason=ok
+GRTUSD adaptive_basis_mr short qty=3.884893 notional=9991.60 status=filled reason=ok
+LDOUSD adaptive_basis_mr long qty=3.721096 notional=9991.20 status=filled reason=ok
+LDOUSD kalman_spread long qty=3.720947 notional=9990.80 status=filled reason=ok
+BONKUSD adaptive_basis_mr short qty=6.261818 notional=9990.40 status=filled reason=ok
+
+ACCOUNTING INTEGRITY AUDIT
+Starting equity: 100000.00
+Ending equity: 99900.05
+Net PnL: -99.95
+Fees: 99.95
+Slippage estimate: 499.62
+Invariant warnings: none
+
+EXECUTION REALISM AUDIT
+Signal t -> execution t+1 principle: enforced by order planner design, not tick-perfect in synthetic smoke mode.
+Modeled costs: commission, half-spread, slippage, and market impact.
+Fast scan: requested date window is preserved, but signal evaluation uses trailing warmup bars for speed.
+Hard limitations: offline starter build cannot verify real L2 depth, borrow availability, latency, or venue outages.
+
+STATISTICAL VALIDITY
+Trades: 25
+Minimum viable trades required before live trust: 200
+Out-of-sample split: required by policy; synthetic smoke run is not alpha evidence.
+Monte Carlo: required before LIVE; not considered passed unless real trade distribution exists.
+
+PROVIDER ERROR LOG
+binance_futures: Binance Futures connector declared but not implemented in offline starter build
+binance: Binance Spot connector declared but not implemented in offline starter build
+bybit: Bybit connector declared but not implemented in offline starter build
+okx: OKX connector declared but not implemented in offline starter build
+hyperliquid: Hyperliquid connector declared but not implemented in offline starter build
+
+ALPHA PROOF GATE
+LIVE eligible: NO
+Failures: ['oos_sharpe=0.00 below required 1.5', 'win_rate_pct=0.00 below required 50.0', 'avg_win_loss=0.00 below required 1.2', 'min_trades=25.00 below required 200', 'paper_months=0.00 below required 3']
+
+QUANT VERDICT FLAGS
+BIAS RISK DETECTED: YES - live venue, L2, and OOS proof are not validated in smoke mode.
+QUESTIONABLE BACKTEST: YES unless run on real, audited data with 200+ OOS trades.
+PRODUCTION READY: NO until alpha proof gate and operator review pass.
+
+REALISM VERDICT DETAIL
+This report is intentionally conservative. Clean synthetic output is not evidence of edge.
+Use BACK for research, FWD-M for manual approval, FWD-A only after paper validation, LIVE only after proof.
+
+PLAIN ENGLISH SUMMARY
+The system ran and produced an audit trail. Treat this as infrastructure validation, not proof the strategies make money.
